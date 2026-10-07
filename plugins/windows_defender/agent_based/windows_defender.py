@@ -175,7 +175,8 @@ def _parse_timestamp(timestamp_str: str, now: float, date_format: str = "eu") ->
         try:
             update_date = time.mktime(time.strptime(timestamp_str, fmt))
             age = now - update_date
-            # Sanity check: signature shouldn't be from the future (allow 1 day tolerance for TZ issues)
+            # Sanity check: signature shouldn't be from the future
+            # (allow 1 day tolerance for TZ issues)
             if age >= -86400:
                 return age
         except ValueError:
