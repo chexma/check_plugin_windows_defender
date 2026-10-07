@@ -23,12 +23,15 @@ A comprehensive Checkmk plugin for monitoring Windows Defender status, signature
 
 ### From MKP File
 
+Download the latest MKP from the
+[Releases page](https://github.com/chexma/checkmk_plugin_windows_defender/releases/latest).
+
 ```bash
 # Upload and install
-mkp add windows_defender-2.5.0.mkp
+mkp add windows_defender-<version>.mkp
 
 # Enable the package
-mkp enable windows_defender 2.5.0
+mkp enable windows_defender <version>
 
 # Restart Apache for ruleset changes (if needed)
 omd restart apache
@@ -40,7 +43,7 @@ Copy the plugin files to your Checkmk site:
 
 ```bash
 # Agent plugin (Windows) - for manual deployment / agent download page
-cp plugins_legacy/agents/windows/plugins/windows_defender.ps1 \
+cp agents/windows/plugins/windows_defender.ps1 \
    ~/local/share/check_mk/agents/windows/plugins/
 
 # Check plugin

@@ -1,0 +1,18 @@
+{'author': 'Andre Eckstein',
+ 'description': 'Windows Defender signature age and service state monitoring '
+                'for checkmk v2.5',
+ 'download_url': 'https://github.com/chexma/checkmk_plugin_windows_defender',
+ 'files': {'agents': ['windows/plugins/windows_defender.ps1'],
+           'cmk_addons_plugins': ['windows_defender/agent_based/windows_defender.py',
+                                  'windows_defender/rulesets/windows_defender.py',
+                                  'windows_defender/rulesets/agent_config.py',
+                                  'windows_defender/graphing/windows_defender.py',
+                                  'windows_defender/checkman/windows_defender',
+                                  'windows_defender/bakery/windows_defender.py',
+                                  'windows_defender/agents/windows_defender.ps1']},
+ 'name': 'windows_defender',
+ 'title': 'Windows Defender Plugin for checkmk v2.5',
+ 'version': '2.5.2',
+ 'version.min_required': '2.5.0',
+ 'version.packaged': 'cmk-mkp-tool 3.0.0',
+ 'version.usable_until': None}
