@@ -15,8 +15,8 @@ from cmk.rulesets.v1.form_specs import (
     SimpleLevels,
     SingleChoice,
     SingleChoiceElement,
-    TimeSpan,
     TimeMagnitude,
+    TimeSpan,
 )
 from cmk.rulesets.v1.rule_specs import CheckParameters, HostCondition, Topic
 

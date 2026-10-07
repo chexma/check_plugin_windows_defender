@@ -16,13 +16,16 @@
 from pathlib import Path
 from typing import Literal
 
+from cmk.bakery.v2_unstable import OS, BakeryPlugin, FileGenerator, Plugin
 from pydantic import BaseModel
-
-from cmk.bakery.v2_unstable import BakeryPlugin, FileGenerator, OS, Plugin
 
 
 class WindowsDefenderBakeryConfig(BaseModel):
-    deployment: tuple[Literal["sync"], None] | tuple[Literal["cached"], float] | tuple[Literal["do_not_deploy"], None]
+    deployment: (
+        tuple[Literal["sync"], None]
+        | tuple[Literal["cached"], float]
+        | tuple[Literal["do_not_deploy"], None]
+    )
 
 
 def get_windows_defender_files(conf: WindowsDefenderBakeryConfig) -> FileGenerator:

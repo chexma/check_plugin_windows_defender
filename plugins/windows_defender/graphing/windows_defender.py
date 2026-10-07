@@ -16,7 +16,6 @@ from cmk.graphing.v1.metrics import (
 )
 from cmk.graphing.v1.perfometers import Closed, FocusRange, Open, Perfometer
 
-
 # Unit for time/age in seconds
 UNIT_TIME = Unit(TimeNotation())
 

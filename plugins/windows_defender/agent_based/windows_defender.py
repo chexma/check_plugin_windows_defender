@@ -42,14 +42,13 @@ from cmk.agent_based.v2 import (
     CheckPlugin,
     CheckResult,
     DiscoveryResult,
-    check_levels,
-    render,
     Result,
     Service,
     State,
     StringTable,
+    check_levels,
+    render,
 )
-
 
 # Type definitions for check parameters
 LevelsType = tuple[Literal["fixed"], tuple[float, float]] | tuple[Literal["no_levels"], None] | None
@@ -137,18 +136,18 @@ WINDOWS_DEFENDER_DEFAULT_LEVELS: dict[str, Any] = {
 # Note: EU config also includes US AM/PM format since Windows can output mixed formats on same host
 DATE_FORMAT_CONFIGS: dict[str, list[str]] = {
     "us": [
-        "%m/%d/%Y %I:%M:%S %p",   # US with AM/PM: 11/18/2021 10:38:19 PM
-        "%m/%d/%Y %H:%M:%S",      # US 24h: 11/18/2021 22:38:19
+        "%m/%d/%Y %I:%M:%S %p",  # US with AM/PM: 11/18/2021 10:38:19 PM
+        "%m/%d/%Y %H:%M:%S",  # US 24h: 11/18/2021 22:38:19
     ],
     "eu": [
-        "%d.%m.%Y %H:%M:%S",      # European with dots: 25.02.2021 22:37:07
-        "%m/%d/%Y %I:%M:%S %p",   # US AM/PM (unambiguous, include for mixed-format hosts)
-        "%d/%m/%Y %H:%M:%S",      # European with slashes: 25/02/2021 22:37:07
-        "%d/%m/%Y %I:%M:%S %p",   # European with AM/PM
+        "%d.%m.%Y %H:%M:%S",  # European with dots: 25.02.2021 22:37:07
+        "%m/%d/%Y %I:%M:%S %p",  # US AM/PM (unambiguous, include for mixed-format hosts)
+        "%d/%m/%Y %H:%M:%S",  # European with slashes: 25/02/2021 22:37:07
+        "%d/%m/%Y %I:%M:%S %p",  # European with AM/PM
     ],
     "iso": [
-        "%Y-%m-%d %H:%M:%S",      # ISO: 2021-02-25 22:37:07
-        "%Y-%m-%dT%H:%M:%S",      # ISO with T separator
+        "%Y-%m-%d %H:%M:%S",  # ISO: 2021-02-25 22:37:07
+        "%Y-%m-%dT%H:%M:%S",  # ISO with T separator
     ],
 }
 
